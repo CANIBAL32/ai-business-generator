@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Business Generator | Proyecto 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Business <span>Generator</span></h1>
+            <p>Escribe un tema y la IA creará una idea de negocio para ti.</p>
+        </header>
+
+        <main>
+            <div class="input-box">
+                <input type="text" id="userInput" placeholder="Ej: Café, Tecnología, Yoga...">
+                <button id="generateBtn">Generar Idea</button>
+            </div>
+
+            <div id="resultContainer" class="result-box hidden">
+                <h3>💡 Idea Generada:</h3>
+                <p id="aiResponse">Esperando tu idea...</p>
+                <div class="loader" id="loader"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
